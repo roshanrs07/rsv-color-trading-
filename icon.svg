@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+<rect width="512" height="512" rx="112" fill="#07110d"/>
+<path d="M90 125h332v54H90zm0 104h332v54H90zm0 104h332v54H90z" fill="#20d889" opacity=".22"/>
+<text x="256" y="300" font-family="Arial,sans-serif" font-size="154" font-weight="900" text-anchor="middle" fill="#20d889">RS</text>
+<text x="256" y="374" font-family="Arial,sans-serif" font-size="36" font-weight="700" text-anchor="middle" fill="#f3fff7">COLOR</text>
+</svg>

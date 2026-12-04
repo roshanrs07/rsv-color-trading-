@@ -1,0 +1,13 @@
+{
+  "name": "RS Color Trading Demo",
+  "short_name": "RS Color",
+  "description": "RS Color Trading practice app using demo points only",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "background_color": "#07110d",
+  "theme_color": "#07110d",
+  "icons": [
+    {"src": "/icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any"}
+  ]
+}
